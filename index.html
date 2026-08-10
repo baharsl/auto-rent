@@ -1,0 +1,1924 @@
+<!DOCTYPE html>
+<html lang="en" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>اتو رنت</title>
+    <link rel="stylesheet" href="./src/css/output.css" />
+  </head>
+  <body class="p-0 bg-[#F3F3F3]">
+    <!-- #region wrapper-->
+    <div class="">
+      <!-- #region banner-->
+      <div>
+        <div
+          class="w-full h-[683px] bg-[url(/../public/img/banner/banner.png)] bg-no-repeat bg-cover mobile:bg-center absolute block"
+        ></div>
+        <div
+          class="desktop:w-[435px] desktop:h-[124px] absolute top-[199px] desktop:left-[890px] font-[font-regular] text-[#FDB713] font-bold desktop:text-5xl desktop:leading-16 mobile:w-[50%] mobile:left-[180px] mobile:text-2xl mobile:leading-11"
+        >
+          اُتـــو رِنت؛ سریع، آسان و به صرفه
+        </div>
+        <img
+          class="absolute top-[123px] desktop:w-[1540px] desktop:h-[499px] right-[px] mobile:w-0 mobile:h-0"
+          src="/img/banner/image 43.png"
+          alt=""
+        />
+        <div
+          class="absolute mobile:top-[300px] desktop:left-[832px] font-normal desktop:w-[490px] desktop:h-[36px] desktop:top-[338px] text-[#F9F9F9] font-[font-regular] desktop:text-xl mobile:w-[60%] mobile:text-sm mobile:left-[140px]"
+        >
+          سرویس دهنده رزرو خودرو در ایران در کمترین زمان ممکن!
+        </div>
+        <div
+          class="flex flex-row-reverse gap-4 absolute top-[390px] desktop:left-[1020px] mobile:left-12"
+        >
+          <!-- دکمه تماس با ما -->
+          <a href="./callus.html"
+            ><button
+              id="click"
+              class="flex items-center gap-2 border border-white text-white px-4 py-2 rounded-lg hover:bg-white hover:text-black transition"
+            >
+              تماس با ما
+              <svg
+                class="w-5 h-5"
+                xmlns="http://www.w3.org/2000/svg"
+                fill="none"
+                viewBox="0 0 24 24"
+                stroke="currentColor"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M17 8l4 4m0 0l-4 4m4-4H3"
+                />
+              </svg></button
+          ></a>
+
+          <!-- دکمه رزرو آسان خودرو -->
+          <button
+            class="flex items-center gap-2 bg-yellow-500 text-black font-bold px-4 py-2 rounded-lg shadow-md hover:bg-yellow-600 transition"
+          >
+            رزرو آسان خودرو
+            <svg
+              class="w-5 h-5"
+              xmlns="http://www.w3.org/2000/svg"
+              fill="none"
+              viewBox="0 0 24 24"
+              stroke="currentColor"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M3 10l1.5-4.5a1 1 0 011-.5h13a1 1 0 011 .5L21 10m-2 0v6a2 2 0 01-2 2h-10a2 2 0 01-2-2v-6m4 4h4"
+              />
+            </svg>
+          </button>
+        </div>
+      </div>
+      <!-- #endregion -->
+      <!-- #region header-->
+      <div
+        class="z-20 desktop:w-[1224px] desktop:h-[96px] bg-[#FFFFFF] desktop:left-[140px] fixed top-0 rounded-br-2xl rounded-bl-2xl desktop:px-[32px] flex desktop:flex-row items-center justify-between mx-auto mobile:h-[140px] mobile:flex-wrap mobile:w-[97%] mobile:mx-[5px]"
+      >
+        <a href="back"
+          ><img
+            class="desktop:w-[151px] desktop:h-[59px] top-[15px] mobile:w-[140px] mobile:mr-[10px]"
+            src=" /img/banner/logo.png"
+            alt=""
+        /></a>
+        <div
+          class="desktop:w-[507px] desktop:h-[28px] flex desktop:flex-row-reverse justify-between mobile:flex-row-reverse mobile:gap-3 mobile:pr-[10px]"
+        >
+          <a href="#"
+            ><p class="text-base text-[#353535] font-[font-regular]">
+              رزرو خودرو
+            </p></a
+          >
+          <a href="#"
+            ><p class="text-base text-[#353535] font-[font-regular]">
+              خدمات ما
+            </p></a
+          >
+          <a href="#"
+            ><p class="text-base text-[#353535] font-[font-regular]">بلاگ</p></a
+          >
+          <a href="./about-us.html"
+            ><p class="text-base text-[#353535] font-[font-regular]">
+              درباره ما
+            </p></a
+          >
+          <a href="./callus.html"
+            ><p class="text-base text-[#353535] font-[font-regular]">
+              تماس با ما
+            </p></a
+          >
+          <img
+            class="w-[20px] h-[20px] text-[#353535]"
+            src=" /img/banner/search.png"
+            alt=""
+          />
+        </div>
+        <button
+          id="openModal"
+          class="w-[122px] h-[40px] px-4 py-2 bg-[#194BF0] text-white rounded-lg shadow mobile:mr-[10px]"
+        >
+          ورود / ثبت‌نام
+        </button>
+
+        <!-- مودال ورود -->
+        <div
+          id="modal"
+          class="fixed inset-0 flex items-center justify-center hidden backdrop-blur-xs"
+        >
+          <div
+            class="desktop:w-[609px] desktop:h-[422px] bg-white rounded-lg shadow-lg p-6 relative flex flex-col mobile:w-[90%]"
+          >
+            <button
+              id="closeModal"
+              class="absolute top-2 right-2 text-gray-600 text-xl"
+            >
+              &times;
+            </button>
+            <div
+              class="w-[151px] h-[59px] flex justify-center mb-4 bg-[url(/../public/img/page-2/Logo.png)] bg-no-repeat desktop:mr-[200px] mobile:mx-auto"
+            ></div>
+            <h2
+              class="w-[115px] h-[35px] text-xl font-bold text-center mb-2 desktop:mr-[223px] font-[font-regular] mobile:mx-auto"
+            >
+              ورود یا ثبت‌نام
+            </h2>
+            <p
+              class="h-[25px] mt-[30px] text-right text-gray-600 mb-4 font-normal text-sm font-[font-regular]"
+            >
+              کد تأیید به شماره موبایل وارد شده ارسال خواهد شد.
+            </p>
+
+            <!-- فیلد ورود شماره موبایل -->
+            <input
+              id="phoneInput"
+              type="text"
+              placeholder="شماره موبایل"
+              class="desktop:w-[545px] h-[48px] p-2 border rounded mb-2 focus:outline-none focus:ring-2 focus:ring-blue-500 mobile:w-[1005]"
+            />
+            <p
+              id="errorText"
+              class="text-red-500 text-sm hidden text-right mb-[20px] font-[font-regular]"
+            >
+              لطفاً شماره موبایل معتبر وارد کنید.
+            </p>
+
+            <!-- تایید قوانین -->
+            <div class="flex items-center mt-2">
+              <input type="checkbox" id="termsCheckbox" class="ml-2" />
+              <label
+                for="termsCheckbox"
+                class="text-sm text-gray-600 font-[font-regular]"
+              >
+                با ورود و ثبت‌نام،
+                <a href="#" class="text-blue-600 font-[font-regular]"
+                  >قوانین اتونت</a
+                >
+                را می‌پذیرم.
+              </label>
+            </div>
+
+            <!-- دکمه تایید -->
+            <button
+              id="openModal2"
+              class="mt-4 w-full bg-blue-600 text-white py-2 rounded opacity-50 cursor-not-allowed"
+            >
+              تأیید و ادامه
+            </button>
+          </div>
+        </div>
+        <!-- مودال مرحله ۲: تایید شماره موبایل -->
+        <div
+          id="modalStep2"
+          class="fixed inset-0 flex items-center justify-center bg-opacity-50 hidden backdrop-blur-xs"
+        >
+          <div
+            class="bg-white rounded-lg shadow-lg p-6 relative desktop:w-[600px] mobile:w-[90%]"
+          >
+            <button
+              id="closeModal2"
+              class="absolute top-2 right-2 text-gray-600 text-xl"
+            >
+              &times;
+            </button>
+            <div
+              class="flex justify-center mb-4 bg-[url(/../public/img/page-2/Logo.png)] bg-no-repeat w-[151px] h-[59px] desktop:mr-[200px] mobile:mx-auto"
+            ></div>
+            <h2
+              class="text-xl font-[font-regular] mb-[50px] font-normal text-center text-[#494949]"
+            >
+              تأیید شماره موبایل
+            </h2>
+            <p class="text-gray-600 font-normal text-sm text-right mb-[20px]">
+              کد پنج رقمی ارسال‌شده را وارد کنید.
+            </p>
+
+            <div class="flex justify-center space-x-2 rtl:space-x-reverse">
+              <input
+                type="text"
+                maxlength="1"
+                class="code-input w-10 h-10 border rounded text-center text-lg"
+              />
+              <input
+                type="text"
+                maxlength="1"
+                class="code-input w-10 h-10 border rounded text-center text-lg"
+              />
+              <input
+                type="text"
+                maxlength="1"
+                class="code-input w-10 h-10 border rounded text-center text-lg"
+              />
+              <input
+                type="text"
+                maxlength="1"
+                class="code-input w-10 h-10 border rounded text-center text-lg"
+              />
+              <input
+                type="text"
+                maxlength="1"
+                class="mr-[10px] code-input w-10 h-10 border rounded text-center text-lg"
+              />
+            </div>
+
+            <button
+              id="verifyCode"
+              class="mt-4 w-full bg-blue-600 text-white py-2 rounded opacity-50 cursor-not-allowed"
+            >
+              ورود
+            </button>
+          </div>
+        </div>
+      </div>
+      <!-- #endregion -->
+      <!-- #region اطلاعات بیشتر درباره ی خودرو -->
+      <div
+        class="z-10 desktop:w-[1223px] desktop:h-[201px] bg-white rounded-[16px] absolute top-[578px] desktop:left-[108px] border desktop:p-[24px] border-[#D7D7D7] desktop:gap-[16px] flex flex-col mobile:w-[100%] mobile:h-[240px] mobile:pt-[10px] mobile:gap-[40px]"
+      >
+        <!-- #region قسمت اول-->
+        <div
+          class="desktop:w-[1175px] h-[40px] flex flex-row justify-between mobile:w-[100%]"
+        >
+          <div
+            class="desktop:w-[430px] h-[40px] desktop:gap-[8px] flex flex-row-reverse items-center justify-center"
+          >
+            <button
+              class="default:w-[135px] h-[40px] rounded-full border border-gray-300 bg-white text-black transition-all duration-300 text-sm font-[font-regular] mobile:w-[30%]"
+              onclick="setActive(this)"
+            >
+              اجاره ماشین عروس
+            </button>
+            <button
+              class="default:w-[135px] h-[40px] rounded-full border border-gray-300 bg-white text-black transition-all duration-300 text-sm font-[font-regular] mobile:w-[30%]"
+              onclick="setActive(this)"
+            >
+              اجاره خودرو بی راننده
+            </button>
+            <button
+              class="desktop:w-[135px] h-[40px] rounded-full border border-blue-600 bg-blue-600 text-white transition-all duration-300 text-sm font-[font-regular] mobile:w-[30%]"
+              onclick="setActive(this)"
+            >
+              اجاره خودرو با راننده
+            </button>
+          </div>
+          <a href="#" class="flex justify-center items-center"
+            ><p class="text-sm font-[font-regular] text-[#194BF0]">
+              اطلاعات بیشتر در مورد رزرو خودرو
+            </p></a
+          >
+        </div>
+
+        <!-- #endregion -->
+        <!-- #region قسمت دوم-->
+        <div
+          class="disabled:w-[1069px] h-[25px] flex flex-row desktop:justify-between mobile:w-[100%] mobile:gap-[20px]"
+        >
+          <div class="w-[121px] h-[25px] flex flex-row items-center gap-[1px]">
+            <div
+              class="w-[16px] h-[16px] bg-[url(/../public/img/banner/arrow-left.png)] bg-no-repeat"
+            ></div>
+            <p class="h-[25px] font-[font-regular] text-sm font-light">
+              محل تحویل خودرو
+            </p>
+          </div>
+          <div class="w-[50%] h-[100%] flex flex-row justify-between">
+            <div
+              class="w-[121px] h-[25px] flex flex-row items-center justify-center gap-[3px]"
+            >
+              <div
+                class="w-[16px] h-[16px] bg-[url(/../public/img/banner/arrow-left.png)] bg-no-repeat"
+              ></div>
+              <p class="h-[25px] font-[font-regular] text-sm font-normal">
+                تاریخ تحویل
+              </p>
+            </div>
+            <div
+              class="w-[121px] h-[25px] flex flex-row items-center justify-center gap-[3px]"
+            >
+              <div
+                class="w-[16px] h-[16px] bg-[url(/../public/img/banner/arrow-left.png)] bg-no-repeat"
+              ></div>
+              <p class="h-[25px] font-[font-regular] text-sm font-normal">
+                ساعت تحویل
+              </p>
+            </div>
+            <div
+              class="w-[121px] h-[25px] flex flex-row items-center justify-center gap-[3px]"
+            >
+              <div
+                class="w-[16px] h-[16px] bg-[url(/../public/img/banner/arrow-left.png)] bg-no-repeat"
+              ></div>
+              <p class="h-[25px] font-[font-regular] text-sm font-normal">
+                تاریخ بازگشت
+              </p>
+            </div>
+            <div
+              class="w-[121px] h-[25px] flex flex-row items-center justify-center gap-[3px]"
+            >
+              <div
+                class="w-[16px] h-[16px] bg-[url(/../public/img/banner/arrow-left.png)] bg-no-repeat"
+              ></div>
+              <p class="h-[25px] font-[font-regular] text-sm font-normal">
+                ساعت بازگشت
+              </p>
+            </div>
+          </div>
+        </div>
+        <!-- #endregion -->
+        <!-- #region قسمت سوم-->
+        <div
+          class="desktop:w-[1175px] h-[56px] rounded-2xl border top-[12px] gap-[12px] border-[#F3F3F3] flex flex-row items-center pr-[10px] mobile:w-[100%]"
+        >
+          <div
+            class="w-[527px] h-[29px] flex flex-row justify-between items-center"
+          >
+            <p class="font-[font-regular]">تهران-فرودگاه امام خمینی</p>
+            <div
+              class="w-[20px] h-[20px] bg-[url(/../public/img/banner/arrow-down.png)]"
+            ></div>
+          </div>
+          <!--خط بین مقادیر -->
+          <div class="h-[32px] border border-[#D7D7D7]"></div>
+          <!--تاریخ-->
+          <div class="w-[111px] h-[31px] justify-between flex items-center">
+            <p
+              class="w-[73px] h-[28px] text-[#212121] size-[16px] font-medium font-[font-regular]"
+            >
+              ۱۴۰۳/۰۲/۱۰
+            </p>
+            <span
+              class="bg-[url(/../public/img/banner/calendar.png)] w-[20px] h-[20px]"
+            ></span>
+          </div>
+          <!--خط بین مقادیر -->
+          <div class="h-[32px] border border-[#D7D7D7]"></div>
+          <!--ساعت-->
+          <div class="w-[111px] h-[31px] justify-between flex items-center">
+            <p
+              class="w-[73px] h-[28px] text-[#212121] size-[16px] font-[font-regular] font-medium"
+            >
+              ۰۷:۰۰
+            </p>
+            <span
+              class="bg-[url(/../public/img/banner/clock.png)] w-[20px] h-[20px]"
+            ></span>
+          </div>
+          <!--خط بین مقادیر -->
+          <div class="h-[32px] border border-[#D7D7D7]"></div>
+          <!--تاریخ-->
+          <div class="w-[111px] h-[31px] justify-between flex items-center">
+            <p
+              class="w-[73px] h-[28px] text-[#212121] size-[16px] font-medium font-[font-regular]"
+            >
+              ۱۴۰۳/۰۲/۱۰
+            </p>
+            <span
+              class="bg-[url(/../public/img/banner/calendar.png)] w-[20px] h-[20px]"
+            ></span>
+          </div>
+          <!--خط بین مقادیر -->
+          <div class="h-[32px] border border-[#D7D7D7]"></div>
+          <!--ساعت-->
+          <div class="w-[111px] h-[31px] justify-between flex items-center">
+            <p
+              class="w-[73px] h-[28px] text-[#212121] size-[16px] font-[font-regular] font-medium"
+            >
+              ۰۷:۰۰
+            </p>
+            <span
+              class="bg-[url(/../public/img/banner/clock.png)] w-[20px] h-[20px]"
+            ></span>
+          </div>
+          <!--قسمت جستجو-->
+          <a href="#"
+            ><div
+              class="w-[56px] h-[56px] bg-[#FDB713] rounded-2xl mr-6 flex items-center justify-center"
+            >
+              <div
+                class="w-[24px] h-[24px] bg-[url(/../public/img/banner/search.png)]"
+              ></div>
+            </div>
+          </a>
+        </div>
+
+        <!-- #endregion -->
+      </div>
+      <!-- #endregion -->
+      <!-- #region brand-->
+      <div
+        class="desktop:w-[100%px] desktop:h-[80px] desktop:top-[828px] gap-[56px] absolute bg-[url(/../public/img/banner/Brand.png)] mobile:w-[100%] mobile:h-[30px] mobile:bg-cover mobile:bg-center mobile:top-[888px]"
+      ></div>
+      <!-- #endregion -->
+      <!-- #region چرا اتو رنت-->
+      <a href="#"
+        ><div
+          class="desktop:w-[1224px] desktop:h-[292px] desktop:top-[955px] mobile:h-[292px] desktop:left-[108px] bg-[url(/../public/img/banner/frame.png)] absolute mobile:top-[955px] mobile:w-[100%] mobile:bg-center"
+        ></div
+      ></a>
+      <!--تحویل در محل-->
+      <a href="تحویل در محل"
+        ><div
+          class="desktop:w-[312px] desktop:h-[186px] top-[1165px] desktop:left-[916px] absolute flex flex-col items-center bg-white rounded-2xl border border-[#D7D7D7] px-[24px] py-[16px] gap-3 mobile:w-[30%] mobile:left-[5px] mobile:h-[260px]"
+        >
+          <div
+            class="w-[72px] h-[72px] rounded-xl border border-[#08237D] p-[12px] gap-[8px]"
+          >
+            <div
+              class="w-[48px] h-[48px] bg-[url(/../public/img/banner/box.png)] bg-no-repeat"
+            ></div>
+          </div>
+          <p
+            class="w-[100px] h-[22px] font-[font-regular] text-base flex items-center justify-center"
+          >
+            تحویل در محل
+          </p>
+          <p
+            class="desktop:w-[264px] desktop:h-[44px] font-[font-regular] text-xs flex items-center justify-center text-[#757575]"
+          >
+            تحویل خودرو در زمان و مکان تعیین شده توسط شما خواهد بود.
+          </p>
+        </div></a
+      >
+
+      <!--پشتیبانی 24ساعته-->
+      <a href="پشتیبانی 24 ساعته"
+        ><div
+          class="desktop:w-[312px] desktop:h-[186px] top-[1165px] desktop:left-[564px] absolute flex flex-col items-center bg-white rounded-2xl border border-[#D7D7D7] px-[24px] py-[16px] gap-3 mobile:w-[30%] mobile:left-[137px] mobile:h-[260px]"
+        >
+          <div
+            class="w-[72px] h-[72px] rounded-xl border border-[#08237D] p-[12px] gap-[8px]"
+          >
+            <div
+              class="w-[48px] h-[48px] bg-[url(/../public/img/banner/24.png)] bg-no-repeat"
+            ></div>
+          </div>
+          <p
+            class="h-[22px] font-[font-regular] text-base flex items-center justify-center"
+          >
+            پشتیبانی ۲۴ ساعته
+          </p>
+          <p
+            class="desktop:w-[264px] desktop:h-[44px] font-[font-regular] text-xs flex items-center justify-center text-[#757575]"
+          >
+            کارشناسان ما در هر زمان و مکان، پاسخگوی سوالات شما خواهند بود.
+          </p>
+        </div></a
+      >
+
+      <!--قیمت مناسب-->
+      <a href="قیمت مناسب"
+        ><div
+          class="desktop:w-[312px] desktop:h-[186px] top-[1165px] desktop:left-[212px] absolute flex flex-col items-center bg-white rounded-2xl border border-[#D7D7D7] px-[24px] py-[16px] gap-3 mobile:w-[30%] mobile:left-[266px] mobile:h-[260px]"
+        >
+          <div
+            class="w-[72px] h-[72px] rounded-xl border border-[#08237D] p-[12px] gap-[8px]"
+          >
+            <div
+              class="w-[48px] h-[48px] bg-[url(/../public/img/banner/wallet.png)] bg-no-repeat"
+            ></div>
+          </div>
+          <p
+            class="h-[22px] font-[font-regular] text-base flex items-center justify-center"
+          >
+            قیمت مناسب
+          </p>
+          <p
+            class="desktop:w-[264px] desktop:h-[44px] font-[font-regular] text-xs flex items-center justify-center text-[#757575]"
+          >
+            هدف ما، ارائه بهترین خدمات با مناسب ترین قیمت ممکن است.
+          </p>
+        </div></a
+      >
+      <!-- #endregion -->
+      <!-- #region cars-->
+      <a href="#"
+        ><div
+          class="bg-[url(/../public/img/banner/cars.png)] desktop:top-[1410px] desktop:left-[108px] desktop:w-[1226px] desktop:h-[144px] absolute mobile:w-[100%] mobile:h-[60px] mobile:bg-cover mobile:top-[1470px]"
+        ></div
+      ></a>
+      <!-- #endregion -->
+      <!-- #region رزرو خودرو-->
+      <div
+        class="w-[845px] h-[109px] desktop:top-[1591px] desktop:left-[297px] absolute flex flex-col items-center mobile:left-[-220px] mobile:top-[1551px]"
+      >
+        <p class="h-[43px] text-2xl font-extralight text-[#5E5E5E]">
+          مشاهده موجودی خودروها
+        </p>
+        <div
+          class="w-[845px] h-[58px] flex flex-row items-center justify-center"
+        >
+          <p class="font-[font-regular] font-extrabold text-3xl">
+            رزرو خودرو در
+          </p>
+          <p class="font-[font-regular] font-extrabold text-3xl text-[#D79C10]">
+            اُتـــورِنت
+          </p>
+        </div>
+      </div>
+      <!--سه گزینه ابی-->
+      <div
+        id="reserve"
+        class="flex gap-3 absolute desktop:top-[1720px] desktop:left-[520px] mobile:top-[1670px]"
+      >
+        <button
+          class="w-[128px] h-[48px] px-6 py-2 rounded-lg border border-blue-600 text-blue-600 transition-all"
+          onclick="selectButton(this)"
+        >
+          اقتصادی
+        </button>
+        <button
+          class="w-[128px] h-[48px] px-6 py-2 rounded-lg border border-blue-600 text-blue-600 transition-all"
+          onclick="selectButton(this)"
+        >
+          لوکس
+        </button>
+        <button
+          class="w-[128px] h-[48px] px-6 py-2 rounded-lg border border-blue-600 text-white bg-blue-600 transition-all"
+          onclick="selectButton(this)"
+        >
+          پرفروش
+        </button>
+      </div>
+      <!--مشاهده همه-->
+      <a href="مشاهده همه"
+        ><div
+          class="w-[184px] h-[48px] desktop:top-[1716px] left-[109px] absolute px-[16px] py-[4px] flex flex-row items-center gap-[8px] mobile:top-[1716px]"
+        >
+          <p class="font-[font-regular] text-[#194BF0]">مشاهده همه</p>
+          <div
+            class="bg-[url(/../public/img/banner/left.png)] w-[20px] h-[20px]"
+          ></div></div
+      ></a>
+      <!--ماشین ها-->
+      <div
+        class="desktop:w-[1224px] h-[1044px] top-[1788px] desktop:left-[108px] absolute flex flex-wrap gap-[24px] mobile:w-[100%] mobile:px-[px]"
+      >
+        <div
+          class="w-[392px] h-[510px] bg-[#FFFFFF] border border-[#D7D7D7] rounded-2xl p-[8px] gap-[9px] flex flex-col items-center"
+        >
+          <!--عکس ماشین-->
+          <div
+            class="w-[350px] h-[225px] rounded-xl border border-[#F3F3F3] bg-[url(/../public/img/rserve/car-1.png)] bg-no-repeat bg-cover"
+          ></div>
+          <!--مشخصات ماشین-->
+          <div class="w-[360px] h-[52px] gap-[8px] flex flex-col">
+            <p class="font-[font-regular] font-extrabold text-base">
+              اجاره بنز E350 سدان
+            </p>
+            <div
+              class="w-[360px] h-[22px] gap-[3px] flex flex-row items-center"
+            >
+              <p
+                class="w-[26px] h-[22px] font-[font-regular] font-normal text-xs text-[#868686]"
+              >
+                مدل:
+              </p>
+              <p
+                class="w-[331px] h-[22px] font-[font-regular] font-normal text-xs text-[#868686]"
+              >
+                ۲۰۱۶
+              </p>
+            </div>
+          </div>
+          <!--اجاره ماشین روزانه-->
+          <div
+            class="w-[360px] h-[44px] bg-[#F3F3F3] rounded-lg p-[8px] gap-[8px] flex flex-row items-center"
+          >
+            <p
+              class="w-[60px] h-[22px] font-[font-regular] font-normal text-xs"
+            >
+              از ۱ تا ۳ روز:
+            </p>
+            <div
+              class="w-[241px] h-[28px] font-[font-regular] font-bold text-base text-[#194BF0]"
+            >
+              ۸,۵۰۰,۰۰۰
+            </div>
+            <p
+              class="w-[27px] h-[22px] font-[font-regular] font-normal text-xs text-[#494949]"
+            >
+              روزانه
+            </p>
+          </div>
+          <!--اجاره ماشین ماهانه-->
+          <div
+            class="w-[360px] h-[44px] bg-[#F3F3F3] rounded-lg p-[8px] gap-[8px] flex flex-row items-center"
+          >
+            <p
+              class="w-[60px] h-[22px] font-[font-regular] font-normal text-xs"
+            >
+              از ۱ تا ۳ روز:
+            </p>
+            <div
+              class="w-[241px] h-[28px] font-[font-regular] font-bold text-base text-[#194BF0]"
+            >
+              ۸,۵۰۰,۰۰۰
+            </div>
+            <p
+              class="w-[32px] h-[22px] font-[font-regular] font-normal text-xs text-[#494949]"
+            >
+              ماهانه
+            </p>
+          </div>
+          <!--خط بین مقادیر-->
+          <div class="w-[360px] h-[1px] border border-[#D7D7D7]"></div>
+          <!--مبلغ ضمانت-->
+          <div
+            class="w-[360px] h-[21px] flex flex-row justify-between items-center"
+          >
+            <p
+              class="w-[65px] h-[21px] font-[font-regular] font-medium text-xs text-[#212121]"
+            >
+              مبلغ ضمانت:
+            </p>
+            <p
+              class="w-[85px] h-[21px] font-[font-regular] text-xs font-bold text-[#212121]"
+            >
+              ۸۰ میلیون تومان
+            </p>
+          </div>
+          <!--درخواست رزرو-->
+          <a href="درخواست رزرو"
+            ><div
+              class="w-[360px] h-[40px] rounded-lg px-[16px] py-[4px] gap-[8px] bg-[#194BF0] flex items-center justify-center transition-transform transform active:scale-95"
+            >
+              <p
+                class="h-[25px] font-[font-regular] font-semibold text-sm text-[#FFFFFF]"
+              >
+                درخواست رزرو
+              </p>
+            </div></a
+          >
+        </div>
+        <div
+          class="w-[392px] h-[510px] bg-[#FFFFFF] border border-[#D7D7D7] rounded-2xl p-[8px] gap-[9px] flex flex-col items-center"
+        >
+          <!--عکس ماشین-->
+          <div
+            class="w-[350px] h-[225px] rounded-xl border border-[#F3F3F3] bg-[url(/../public/img/rserve/car-2.png)] bg-no-repeat bg-cover"
+          ></div>
+          <!--مشخصات ماشین-->
+          <div class="w-[360px] h-[52px] gap-[8px] flex flex-col">
+            <p class="font-[font-regular] font-extrabold text-base">
+              اجاره بنز E350 سدان
+            </p>
+            <div
+              class="w-[360px] h-[22px] gap-[3px] flex flex-row items-center"
+            >
+              <p
+                class="w-[26px] h-[22px] font-[font-regular] font-normal text-xs text-[#868686]"
+              >
+                مدل:
+              </p>
+              <p
+                class="w-[331px] h-[22px] font-[font-regular] font-normal text-xs text-[#868686]"
+              >
+                ۲۰۱۶
+              </p>
+            </div>
+          </div>
+          <!--اجاره ماشین روزانه-->
+          <div
+            class="w-[360px] h-[44px] bg-[#F3F3F3] rounded-lg p-[8px] gap-[8px] flex flex-row items-center"
+          >
+            <p
+              class="w-[60px] h-[22px] font-[font-regular] font-normal text-xs"
+            >
+              از ۱ تا ۳ روز:
+            </p>
+            <div
+              class="w-[241px] h-[28px] font-[font-regular] font-bold text-base text-[#194BF0]"
+            >
+              ۸,۵۰۰,۰۰۰
+            </div>
+            <p
+              class="w-[27px] h-[22px] font-[font-regular] font-normal text-xs text-[#494949]"
+            >
+              روزانه
+            </p>
+          </div>
+          <!--اجاره ماشین ماهانه-->
+          <div
+            class="w-[360px] h-[44px] bg-[#F3F3F3] rounded-lg p-[8px] gap-[8px] flex flex-row items-center"
+          >
+            <p
+              class="w-[60px] h-[22px] font-[font-regular] font-normal text-xs"
+            >
+              از ۱ تا ۳ روز:
+            </p>
+            <div
+              class="w-[241px] h-[28px] font-[font-regular] font-bold text-base text-[#194BF0]"
+            >
+              ۸,۵۰۰,۰۰۰
+            </div>
+            <p
+              class="w-[32px] h-[22px] font-[font-regular] font-normal text-xs text-[#494949]"
+            >
+              ماهانه
+            </p>
+          </div>
+          <!--خط بین مقادیر-->
+          <div class="w-[360px] h-[1px] border border-[#D7D7D7]"></div>
+          <!--مبلغ ضمانت-->
+          <div
+            class="w-[360px] h-[21px] flex flex-row justify-between items-center"
+          >
+            <p
+              class="w-[65px] h-[21px] font-[font-regular] font-medium text-xs text-[#212121]"
+            >
+              مبلغ ضمانت:
+            </p>
+            <p
+              class="w-[85px] h-[21px] font-[font-regular] text-xs font-bold text-[#212121]"
+            >
+              ۸۰ میلیون تومان
+            </p>
+          </div>
+          <!--درخواست رزرو-->
+          <a href="درخواست رزرو"
+            ><div
+              class="w-[360px] h-[40px] rounded-lg px-[16px] py-[4px] gap-[8px] bg-[#194BF0] flex items-center justify-center transition-transform transform active:scale-95"
+            >
+              <p
+                class="h-[25px] font-[font-regular] font-semibold text-sm text-[#FFFFFF]"
+              >
+                درخواست رزرو
+              </p>
+            </div></a
+          >
+        </div>
+
+        <div
+          class="w-[392px] h-[510px] bg-[#FFFFFF] border border-[#D7D7D7] rounded-2xl p-[8px] gap-[9px] flex flex-col items-center"
+        >
+          <!--عکس ماشین-->
+          <div
+            class="w-[350px] h-[225px] rounded-xl border border-[#F3F3F3] bg-[url(/../public/img/rserve/car-3.png)] bg-no-repeat bg-cover"
+          ></div>
+          <!--مشخصات ماشین-->
+          <div class="w-[360px] h-[52px] gap-[8px] flex flex-col">
+            <p class="font-[font-regular] font-extrabold text-base">
+              اجاره بنز E350 سدان
+            </p>
+            <div
+              class="w-[360px] h-[22px] gap-[3px] flex flex-row items-center"
+            >
+              <p
+                class="w-[26px] h-[22px] font-[font-regular] font-normal text-xs text-[#868686]"
+              >
+                مدل:
+              </p>
+              <p
+                class="w-[331px] h-[22px] font-[font-regular] font-normal text-xs text-[#868686]"
+              >
+                ۲۰۱۶
+              </p>
+            </div>
+          </div>
+          <!--اجاره ماشین روزانه-->
+          <div
+            class="w-[360px] h-[44px] bg-[#F3F3F3] rounded-lg p-[8px] gap-[8px] flex flex-row items-center"
+          >
+            <p
+              class="w-[60px] h-[22px] font-[font-regular] font-normal text-xs"
+            >
+              از ۱ تا ۳ روز:
+            </p>
+            <div
+              class="w-[241px] h-[28px] font-[font-regular] font-bold text-base text-[#194BF0]"
+            >
+              ۸,۵۰۰,۰۰۰
+            </div>
+            <p
+              class="w-[27px] h-[22px] font-[font-regular] font-normal text-xs text-[#494949]"
+            >
+              روزانه
+            </p>
+          </div>
+          <!--اجاره ماشین ماهانه-->
+          <div
+            class="w-[360px] h-[44px] bg-[#F3F3F3] rounded-lg p-[8px] gap-[8px] flex flex-row items-center"
+          >
+            <p
+              class="w-[60px] h-[22px] font-[font-regular] font-normal text-xs"
+            >
+              از ۱ تا ۳ روز:
+            </p>
+            <div
+              class="w-[241px] h-[28px] font-[font-regular] font-bold text-base text-[#194BF0]"
+            >
+              ۸,۵۰۰,۰۰۰
+            </div>
+            <p
+              class="w-[32px] h-[22px] font-[font-regular] font-normal text-xs text-[#494949]"
+            >
+              ماهانه
+            </p>
+          </div>
+          <!--خط بین مقادیر-->
+          <div class="w-[360px] h-[1px] border border-[#D7D7D7]"></div>
+          <!--مبلغ ضمانت-->
+          <div
+            class="w-[360px] h-[21px] flex flex-row justify-between items-center"
+          >
+            <p
+              class="w-[65px] h-[21px] font-[font-regular] font-medium text-xs text-[#212121]"
+            >
+              مبلغ ضمانت:
+            </p>
+            <p
+              class="w-[85px] h-[21px] font-[font-regular] text-xs font-bold text-[#212121]"
+            >
+              ۸۰ میلیون تومان
+            </p>
+          </div>
+          <!--درخواست رزرو-->
+          <a href="درخواست رزرو"
+            ><div
+              class="w-[360px] h-[40px] rounded-lg px-[16px] py-[4px] gap-[8px] bg-[#194BF0] flex items-center justify-center transition-transform transform active:scale-95"
+            >
+              <p
+                class="h-[25px] font-[font-regular] font-semibold text-sm text-[#FFFFFF]"
+              >
+                درخواست رزرو
+              </p>
+            </div></a
+          >
+        </div>
+
+        <div
+          class="w-[392px] h-[510px] bg-[#FFFFFF] border border-[#D7D7D7] rounded-2xl p-[8px] gap-[9px] flex flex-col items-center"
+        >
+          <!--عکس ماشین-->
+          <div
+            class="w-[350px] h-[225px] rounded-xl border border-[#F3F3F3] bg-[url(/../public/img/rserve/car-4.png)] bg-no-repeat bg-cover"
+          ></div>
+          <!--مشخصات ماشین-->
+          <div class="w-[360px] h-[52px] gap-[8px] flex flex-col">
+            <p class="font-[font-regular] font-extrabold text-base">
+              اجاره بنز E350 سدان
+            </p>
+            <div
+              class="w-[360px] h-[22px] gap-[3px] flex flex-row items-center"
+            >
+              <p
+                class="w-[26px] h-[22px] font-[font-regular] font-normal text-xs text-[#868686]"
+              >
+                مدل:
+              </p>
+              <p
+                class="w-[331px] h-[22px] font-[font-regular] font-normal text-xs text-[#868686]"
+              >
+                ۲۰۱۶
+              </p>
+            </div>
+          </div>
+          <!--اجاره ماشین روزانه-->
+          <div
+            class="w-[360px] h-[44px] bg-[#F3F3F3] rounded-lg p-[8px] gap-[8px] flex flex-row items-center"
+          >
+            <p
+              class="w-[60px] h-[22px] font-[font-regular] font-normal text-xs"
+            >
+              از ۱ تا ۳ روز:
+            </p>
+            <div
+              class="w-[241px] h-[28px] font-[font-regular] font-bold text-base text-[#194BF0]"
+            >
+              ۸,۵۰۰,۰۰۰
+            </div>
+            <p
+              class="w-[27px] h-[22px] font-[font-regular] font-normal text-xs text-[#494949]"
+            >
+              روزانه
+            </p>
+          </div>
+          <!--اجاره ماشین ماهانه-->
+          <div
+            class="w-[360px] h-[44px] bg-[#F3F3F3] rounded-lg p-[8px] gap-[8px] flex flex-row items-center"
+          >
+            <p
+              class="w-[60px] h-[22px] font-[font-regular] font-normal text-xs"
+            >
+              از ۱ تا ۳ روز:
+            </p>
+            <div
+              class="w-[241px] h-[28px] font-[font-regular] font-bold text-base text-[#194BF0]"
+            >
+              ۸,۵۰۰,۰۰۰
+            </div>
+            <p
+              class="w-[32px] h-[22px] font-[font-regular] font-normal text-xs text-[#494949]"
+            >
+              ماهانه
+            </p>
+          </div>
+          <!--خط بین مقادیر-->
+          <div class="w-[360px] h-[1px] border border-[#D7D7D7]"></div>
+          <!--مبلغ ضمانت-->
+          <div
+            class="w-[360px] h-[21px] flex flex-row justify-between items-center"
+          >
+            <p
+              class="w-[65px] h-[21px] font-[font-regular] font-medium text-xs text-[#212121]"
+            >
+              مبلغ ضمانت:
+            </p>
+            <p
+              class="w-[85px] h-[21px] font-[font-regular] text-xs font-bold text-[#212121]"
+            >
+              ۸۰ میلیون تومان
+            </p>
+          </div>
+          <!--درخواست رزرو-->
+          <a href="درخواست رزرو"
+            ><div
+              class="w-[360px] h-[40px] rounded-lg px-[16px] py-[4px] gap-[8px] bg-[#194BF0] flex items-center justify-center transition-transform transform active:scale-95"
+            >
+              <p
+                class="h-[25px] font-[font-regular] font-semibold text-sm text-[#FFFFFF]"
+              >
+                درخواست رزرو
+              </p>
+            </div></a
+          >
+        </div>
+
+        <div
+          class="w-[392px] h-[510px] bg-[#FFFFFF] border border-[#D7D7D7] rounded-2xl p-[8px] gap-[9px] flex flex-col items-center"
+        >
+          <!--عکس ماشین-->
+          <div
+            class="w-[350px] h-[225px] rounded-xl border border-[#F3F3F3] bg-[url(/../public/img/rserve/car-5.png)] bg-no-repeat bg-cover"
+          ></div>
+          <!--مشخصات ماشین-->
+          <div class="w-[360px] h-[52px] gap-[8px] flex flex-col">
+            <p class="font-[font-regular] font-extrabold text-base">
+              اجاره بنز E350 سدان
+            </p>
+            <div
+              class="w-[360px] h-[22px] gap-[3px] flex flex-row items-center"
+            >
+              <p
+                class="w-[26px] h-[22px] font-[font-regular] font-normal text-xs text-[#868686]"
+              >
+                مدل:
+              </p>
+              <p
+                class="w-[331px] h-[22px] font-[font-regular] font-normal text-xs text-[#868686]"
+              >
+                ۲۰۱۶
+              </p>
+            </div>
+          </div>
+          <!--اجاره ماشین روزانه-->
+          <div
+            class="w-[360px] h-[44px] bg-[#F3F3F3] rounded-lg p-[8px] gap-[8px] flex flex-row items-center"
+          >
+            <p
+              class="w-[60px] h-[22px] font-[font-regular] font-normal text-xs"
+            >
+              از ۱ تا ۳ روز:
+            </p>
+            <div
+              class="w-[241px] h-[28px] font-[font-regular] font-bold text-base text-[#194BF0]"
+            >
+              ۸,۵۰۰,۰۰۰
+            </div>
+            <p
+              class="w-[27px] h-[22px] font-[font-regular] font-normal text-xs text-[#494949]"
+            >
+              روزانه
+            </p>
+          </div>
+          <!--اجاره ماشین ماهانه-->
+          <div
+            class="w-[360px] h-[44px] bg-[#F3F3F3] rounded-lg p-[8px] gap-[8px] flex flex-row items-center"
+          >
+            <p
+              class="w-[60px] h-[22px] font-[font-regular] font-normal text-xs"
+            >
+              از ۱ تا ۳ روز:
+            </p>
+            <div
+              class="w-[241px] h-[28px] font-[font-regular] font-bold text-base text-[#194BF0]"
+            >
+              ۸,۵۰۰,۰۰۰
+            </div>
+            <p
+              class="w-[32px] h-[22px] font-[font-regular] font-normal text-xs text-[#494949]"
+            >
+              ماهانه
+            </p>
+          </div>
+          <!--خط بین مقادیر-->
+          <div class="w-[360px] h-[1px] border border-[#D7D7D7]"></div>
+          <!--مبلغ ضمانت-->
+          <div
+            class="w-[360px] h-[21px] flex flex-row justify-between items-center"
+          >
+            <p
+              class="w-[65px] h-[21px] font-[font-regular] font-medium text-xs text-[#212121]"
+            >
+              مبلغ ضمانت:
+            </p>
+            <p
+              class="w-[85px] h-[21px] font-[font-regular] text-xs font-bold text-[#212121]"
+            >
+              ۸۰ میلیون تومان
+            </p>
+          </div>
+          <!--درخواست رزرو-->
+          <a href="درخواست رزرو"
+            ><div
+              class="w-[360px] h-[40px] rounded-lg px-[16px] py-[4px] gap-[8px] bg-[#194BF0] flex items-center justify-center transition-transform transform active:scale-95"
+            >
+              <p
+                class="h-[25px] font-[font-regular] font-semibold text-sm text-[#FFFFFF]"
+              >
+                درخواست رزرو
+              </p>
+            </div></a
+          >
+        </div>
+        <div
+          class="w-[392px] h-[510px] bg-[#FFFFFF] border border-[#D7D7D7] rounded-2xl p-[8px] gap-[9px] flex flex-col items-center"
+        >
+          <!--عکس ماشین-->
+          <div
+            class="w-[350px] h-[225px] rounded-xl border border-[#F3F3F3] bg-[url(/../public/img/rserve/car-6.png)] bg-no-repeat bg-cover"
+          ></div>
+          <!--مشخصات ماشین-->
+          <div class="w-[360px] h-[52px] gap-[8px] flex flex-col">
+            <p class="font-[font-regular] font-extrabold text-base">
+              اجاره بنز E350 سدان
+            </p>
+            <div
+              class="w-[360px] h-[22px] gap-[3px] flex flex-row items-center"
+            >
+              <p
+                class="w-[26px] h-[22px] font-[font-regular] font-normal text-xs text-[#868686]"
+              >
+                مدل:
+              </p>
+              <p
+                class="w-[331px] h-[22px] font-[font-regular] font-normal text-xs text-[#868686]"
+              >
+                ۲۰۱۶
+              </p>
+            </div>
+          </div>
+          <!--اجاره ماشین روزانه-->
+          <div
+            class="w-[360px] h-[44px] bg-[#F3F3F3] rounded-lg p-[8px] gap-[8px] flex flex-row items-center"
+          >
+            <p
+              class="w-[60px] h-[22px] font-[font-regular] font-normal text-xs"
+            >
+              از ۱ تا ۳ روز:
+            </p>
+            <div
+              class="w-[241px] h-[28px] font-[font-regular] font-bold text-base text-[#194BF0]"
+            >
+              ۸,۵۰۰,۰۰۰
+            </div>
+            <p
+              class="w-[27px] h-[22px] font-[font-regular] font-normal text-xs text-[#494949]"
+            >
+              روزانه
+            </p>
+          </div>
+          <!--اجاره ماشین ماهانه-->
+          <div
+            class="w-[360px] h-[44px] bg-[#F3F3F3] rounded-lg p-[8px] gap-[8px] flex flex-row items-center"
+          >
+            <p
+              class="w-[60px] h-[22px] font-[font-regular] font-normal text-xs"
+            >
+              از ۱ تا ۳ روز:
+            </p>
+            <div
+              class="w-[241px] h-[28px] font-[font-regular] font-bold text-base text-[#194BF0]"
+            >
+              ۸,۵۰۰,۰۰۰
+            </div>
+            <p
+              class="w-[32px] h-[22px] font-[font-regular] font-normal text-xs text-[#494949]"
+            >
+              ماهانه
+            </p>
+          </div>
+          <!--خط بین مقادیر-->
+          <div class="w-[360px] h-[1px] border border-[#D7D7D7]"></div>
+          <!--مبلغ ضمانت-->
+          <div
+            class="w-[360px] h-[21px] flex flex-row justify-between items-center"
+          >
+            <p
+              class="w-[65px] h-[21px] font-[font-regular] font-medium text-xs text-[#212121]"
+            >
+              مبلغ ضمانت:
+            </p>
+            <p
+              class="w-[85px] h-[21px] font-[font-regular] text-xs font-bold text-[#212121]"
+            >
+              ۸۰ میلیون تومان
+            </p>
+          </div>
+          <!--درخواست رزرو-->
+          <a href="درخواست رزرو"
+            ><div
+              class="w-[360px] h-[40px] rounded-lg px-[16px] py-[4px] gap-[8px] bg-[#194BF0] flex items-center justify-center transition-transform transform active:scale-95"
+            >
+              <p
+                class="h-[25px] font-[font-regular] font-semibold text-sm text-[#FFFFFF]"
+              >
+                درخواست رزرو
+              </p>
+            </div></a
+          >
+        </div>
+      </div>
+
+      <!-- #endregion -->
+      <!-- #region چگونه در وبسایت...-->
+      <div
+        class="w-[362px] h-[95px] desktop:top-[2880px] desktop:left-[538px] gap-[20px] absolute flex flex-col items-center mobile:top-[4997px]"
+      >
+        <p
+          class="h-[42px] font-[font-regular] font-normal text-2xl text-[#5E5E5E]"
+        >
+          چگونه در وبسایت
+        </p>
+        <div
+          class="w-[362px] h-[45px] flex flex-row items-center justify-center"
+        >
+          <p class="font-[font-regular] text-[#D79C10] font-bold text-3xl">
+            اُتـــورِنت،
+          </p>
+          <p class="font-[font-regular] text-[#353535] font-bold text-3xl">
+            خودرو رزرو کنیم؟
+          </p>
+        </div>
+      </div>
+      <!--مرحله 1-->
+      <div
+        class="w-[52px] h-[80px] desktop:top-[3033px] desktop:left-[1231px] absolute bg-[url(/../public/img/banner/1.png)] bg-no-repeat mobile:top-[5133px]"
+      ></div>
+      <div
+        class="w-[366px] h-[92px] desktop:top-[3100px] desktop:left-[960px] absolute gap-[16px] flex items-center mobile:top-[5183px]"
+      >
+        <!--لوگو-->
+        <div
+          class="w-[80px] h-[80px] rounded-2xl border border-[#D7D7D7] bg-white flex items-center justify-center"
+        >
+          <div
+            class="bg-[url(/../public/img/rserve/ma1.png)] w-[48px] h-[48px]"
+          ></div>
+        </div>
+        <div class="gap-[8px] flex flex-col">
+          <!--عنوان-->
+          <div class="w-[270px] h-[34px] flex flex-row">
+            <p class="font-[font-regular] text-[#D79C10] font-bold text-2xl">
+              خودروی
+            </p>
+            <p class="font-[font-regular] font-bold text-2xl">
+              خود را انتخاب کنید.
+            </p>
+          </div>
+          <!--توضیحات-->
+          <div
+            class="w-[258px] h-[50px] font-[font-regular] font-medium text-base text-[#5E5E5E]"
+          >
+            خودروی مورد نظر خود را، متناسب با درخواست خود انتخاب کنید.
+          </div>
+        </div>
+      </div>
+      <!--مرحله 2-->
+      <div
+        class="w-[90px] h-[80px] desktop:top-[3037px] desktop:left-[85px] absolute bg-[url(/../public/img/banner/2.png)] bg-no-repeat mobile:top-[5333px] mobile:left-[20px]"
+      ></div>
+      <div
+        class="w-[356px] h-[92px] desktop:top-[3100px] desktop:left-[100px] gap-[16px] absolute flex items-center mobile:top-[5399px]"
+      >
+        <div class="w-[260px] h-[92px] gap-[8px] flex flex-col">
+          <!--عنوان-->
+          <div class="w-[260px] h-[34px] flex">
+            <p class="font-[font-regular] font-bold text-2xl text-[#D79C10]">
+              تاریخ
+            </p>
+            <p class="font-[font-regular] font-bold text-2xl text-[#212121]">
+              تحویل را تعیین کنید.
+            </p>
+          </div>
+          <!--توضیحات-->
+          <p
+            class="w-[260px] h-[50px] font-[font-regular] font-medium text-base text-[#5E5E5E]"
+          >
+            تاریخ موردنظر خود را از تقویم، انتخاب و رزرو کنید
+          </p>
+        </div>
+        <!--لوگو-->
+        <div
+          class="w-[80px] h-[80px] rounded-2xl border border-[#D7D7D7] bg-white flex items-center justify-center"
+        >
+          <div
+            class="bg-[url(/../public/img/banner/vector.png)] w-[48px] h-[48px] bg-no-repeat top-[16px] left-[16px]"
+          ></div>
+        </div>
+      </div>
+      <!--مرحله 3-->
+      <div
+        class="w-[112px] h-[80px] desktop:top-[3560px] desktop:left-[1229px] absolute bg-[url(/../public/img/banner/3.png)] bg-no-repeat mobile:top-[5553px]"
+      ></div>
+      <div
+        class="w-[363px] h-[117px] desktop:top-[3610px] desktop:left-[958px] absolute gap-[16px] flex items-center mobile:top-[5599px] mobile:left-[-5px]"
+      >
+        <!--لوگو-->
+        <div
+          class="w-[80px] h-[80px] rounded-2xl border border-[#D7D7D7] bg-white flex items-center justify-center"
+        >
+          <div
+            class="bg-[url(/../public/img/banner/cards.png)] w-[48px] h-[48px]"
+          ></div>
+        </div>
+        <div class="gap-[8px] flex flex-col">
+          <!--عنوان-->
+          <div class="w-[270px] h-[34px] flex flex-row">
+            <p class="font-[font-regular] text-[#D79C10] font-bold text-2xl">
+              هزینه
+            </p>
+            <p class="font-[font-regular] font-bold text-2xl">
+              اجاره را پرداخت کنید.
+            </p>
+          </div>
+          <!--توضیحات-->
+          <div
+            class="w-[258px] h-[50px] font-[font-regular] font-medium text-base text-[#5E5E5E]"
+          >
+            می توانید از طریق کیف پول آنلاین یا کارت های عضو شبکه شتاب هزینه
+            اجاره را پرداخت کنید.
+          </div>
+        </div>
+      </div>
+      <!--مرحله 4-->
+      <div
+        class="w-[92px] h-[80px] desktop:top-[3550px] desktop:left-[95px] absolute bg-[url(/../public/img/banner/4.png)] bg-no-repeat mobile:top-[5780px] mobile:left-[25px]"
+      ></div>
+      <div
+        class="w-[354px] h-[92px] desktop:top-[3620px] desktop:left-[108px] gap-[16px] absolute flex items-center mobile:top-[5850px]"
+      >
+        <div class="w-[260px] h-[92px] gap-[8px] flex flex-col">
+          <!--عنوان-->
+          <div class="w-[260px] h-[34px] flex">
+            <p class="font-[font-regular] font-bold text-2xl text-[#D79C10]">
+              خودرو
+            </p>
+            <p class="font-[font-regular] font-bold text-2xl text-[#212121]">
+              را دریافت کنید.
+            </p>
+          </div>
+          <!--توضیحات-->
+          <p
+            class="w-[260px] h-[50px] font-[font-regular] font-medium text-base text-[#5E5E5E]"
+          >
+            در زمان و مکان تعیین شده، خودروی خود را دریافت کنید.
+          </p>
+        </div>
+        <!--لوگو-->
+        <div
+          class="w-[80px] h-[80px] rounded-2xl border border-[#D7D7D7] bg-white flex items-center justify-center"
+        >
+          <div
+            class="bg-[url(/../public/img/banner/key.png)] w-[48px] h-[48px] bg-no-repeat top-[16px] left-[16px]"
+          ></div>
+        </div>
+      </div>
+      <!--ماشین بزرگه-->
+      <div
+        class="desktop:w-[47px] desktop:h-[893px] top-[3076px] left-[693px] absolute bg-[url(/../public/img/banner/line.png)]"
+      ></div>
+      <div
+        class="bg-[url(/../public/img/rserve/cars.png)] w-[392px] h-[746px] absolute top-[3116px] left-[525px]"
+      ></div>
+      <!-- #endregion -->
+      <!-- #region سوالات متداول-->
+      <!--متن بولد بالا-->
+      <div
+        id="ask"
+        class="desktop:w-[845px] h-[95px] desktop:top-[4022px] desktop:left-[297px] gap-[20px] absolute mobile:top-[5995px] mobile:w-[100%]"
+      >
+        <p
+          class="h-[42px] font-[font-regular] font-normal text-2xl text-[#5E5E5E] text-center"
+        >
+          پر تکرارترین سؤالاتی که پرسیدید
+        </p>
+        <div
+          class="desktop:w-[845px] h-[45px] flex flex-row items-center justify-center mobile:w-[100%]"
+        >
+          <p class="font-[font-regular] font-bold text-3xl">سؤالات</p>
+          <p class="font-[font-regular] font-bold text-3xl text-[#D79C10]">
+            متداول
+          </p>
+        </div>
+      </div>
+      <!--قاب کلی-->
+      <div
+        class="desktop:w-[1224px] desktop:h-[459px] desktop:top-[4141px] desktop:left-[108px] gap-[24px] absolute flex desktop:flex-row mobile:top-[6095px] mobile:flex-col mobile:w-[100%]"
+      >
+        <!--سوالات-->
+        <div
+          class="desktop:w-[808px] h-[459px] gap-[16px] flex flex-col mobile:w-[100%]"
+        >
+          <div
+            class="desktop:w-[808px] h-[76px] rounded-2xl border border-[#D7D7D7] px-[16px] py-[24px] gap-[8px] bg-[#FFFFFF] flex flex-row mobile:w-[100%]"
+          >
+            <div
+              class="w-[24px] h-[24px] bg-[url(/../public/img/rserve/plus.png)]"
+            ></div>
+            <p class="font-[font-regular] font-medium text-base">
+              در صورت بروز نقص فنی برای خودرو چه اتفاقی می افتد؟
+            </p>
+          </div>
+
+          <div
+            class="desktop:w-[808px] h-[183px] rounded-2xl border border-[#D7D7D7] p-[16px] gap-[8px] bg-[#FFFFFF] flex flex-col mobile:w-[100%]"
+          >
+            <div class="h-[40px] flex flex-row items-center">
+              <div
+                class="w-[24px] h-[24px] bg-[url(/../public/img/rserve/minus.png)]"
+              ></div>
+              <p class="h-[28px] font-[font-regular] font-medium text-base">
+                هزینه بنزین و کارواش در خودروهای اجاره ای به عهده کیست؟
+              </p>
+            </div>
+            <p
+              class="desktop:w-[776px] h-[107px] font-[font-regular] font-normal text-sm text-[#727272] leading-7"
+            >
+              در زمان اجاره خودرو بدون راننده خودروها کارواش شده و با باک بنزین
+              پر تحویل مشتریان عزیز می گردد. در زمان استرداد خودرو در صورتی که
+              خودرو به کارواش نیاز داشته و یا خودرو دارای کسر سوخت باشد هزینه آن
+              بر عهده مشتری می باشد.
+            </p>
+          </div>
+
+          <div
+            class="desktop:w-[808px] h-[76px] rounded-2xl border border-[#D7D7D7] px-[16px] py-[24px] gap-[8px] bg-[#FFFFFF] flex flex-row mobile:w-[100%]"
+          >
+            <div
+              class="w-[24px] h-[24px] bg-[url(/../public/img/rserve/plus.png)]"
+            ></div>
+            <p class="font-[font-regular] font-medium text-base">
+              آیا ماشین های اتورنت دارای بیمه هستند؟
+            </p>
+          </div>
+
+          <div
+            class="desktop:w-[808px] h-[76px] rounded-2xl border border-[#D7D7D7] px-[16px] py-[24px] gap-[8px] bg-[#FFFFFF] flex flex-row mobile:w-[100%]"
+          >
+            <div
+              class="w-[24px] h-[24px] bg-[url(/../public/img/rserve/plus.png)]"
+            ></div>
+            <p class="font-[font-regular] font-medium text-base">
+              محدودیت کیلومتر در اجاره خودرو چقدر می باشد؟
+            </p>
+          </div>
+        </div>
+        <!--عکس-->
+        <div
+          class="w-[392px] h-[459px] bg-[url(/../public/img/rserve/ask.png)]"
+        ></div>
+      </div>
+      <!-- #endregion -->
+      <!-- #region نظرات مشتریان-->
+      <!--متن بولد بالا-->
+      <div
+        class="desktop:w-[845px] h-[95px] desktop:top-[4648px] desktop:left-[297px] gap-[20px] absolute mobile:top-[7090px] mobile:w-[100%]"
+      >
+        <p
+          class="h-[42px] font-[font-regular] font-normal text-2xl text-[#5E5E5E] text-center"
+        >
+          آنچه مشتریان ما درموردمان گفته‌اند.
+        </p>
+        <div
+          class="desktop:w-[845px] h-[45px] flex flex-row items-center justify-center mobile:w-]100%"
+        >
+          <p class="font-[font-regular] font-bold text-3xl">نظرات</p>
+          <p class="font-[font-regular] font-bold text-3xl text-[#D79C10]">
+            مشتریان
+          </p>
+        </div>
+      </div>
+      <div
+        class="desktop:w-[1225px] desktop:h-[511px] desktop:top-[4767px] desktop:left-[107px] gap-[24px] absolute flex flex-col mobile:top-[7199px] mobile:w-[100%]"
+      >
+        <!--قسمت بالایی-->
+        <div
+          class="desktop:w-[1222px] desktop:h-[391px] rounded-2xl border py-[16px] gap-[24px] bg-[#FFFFFF] border-[#D7D7D7] flex flex-col items-center mobile:h-[490px]"
+        >
+          <div class="w-[136px] h-[228px] py-[16px] gap-[4px]">
+            <div
+              class="w-[136px] h-[136px] bg-[url(/../public/img/rserve/f-1.png)] bg-cover rounded-full border-[5px] border-[#194BF0]"
+            ></div>
+            <p
+              class="h-[28px] font-[font-regular] font-medium text-base text-center"
+            >
+              اولدوز بهاور
+            </p>
+            <div
+              class="bg-[url(/../public/img/rserve/star.png)] w-[136px] h-[24px]"
+            ></div>
+          </div>
+          <p
+            class="desktop:w-[776px] desktop:h-[107px] font-[font-regular] font-normal text-sm text-center text-[#727272] leading-7 mobile:w-[100%] mobile:px-[20px]"
+          >
+            اولین بار بود که برای مسافرت ماشین اجاره می‌کردم و به دنبال یک شرکت
+            با سابقه و مطمئن می‌گشتم!بدون هیچ شکی میگم، اتو رنت تو کار خودش
+            بهترینه!پشتیبانی عالی، هزینه بسیار مناسب، آسان بودن روند اجاره و
+            رزرو؛ هرچی بگم کم گفتم!حتماً دفعه بعد هم برای اجاره ماشین به سراغشون
+            میام.
+          </p>
+        </div>
+        <!--قسمت پایینی-->
+        <div
+          class="desktop:w-[1224px] desktop:h-[96px] gap-[24px] flex desktop:flex-row mobile:flex-col mobile:mx-auto"
+        >
+          <div
+            class="w-[288px] h-[96px] rounded-2xl border border-[#D7D7D7] p-[16px] gap-[8px] bg-[#FDB713]"
+          >
+            <div
+              class="w-[256px] h-[64px] gap-[16px] flex flex-row justify-around"
+            >
+              <div
+                class="bg-[url(/../public/img/rserve/f-1.png)] w-[64px] h-[64px] rounded-full bg-cover"
+              ></div>
+              <div class="h-[61px] flex flex-col gap-[8px]">
+                <p
+                  class="w-[89px] h-[28px] font-[font-regular] text-base font-medium"
+                >
+                  اولدوز بهاور
+                </p>
+                <p
+                  class="h-[28px] font-[font-regular] text-base font-medium text-[#494949]"
+                >
+                  ۲۷ دی ماه ۱۳۸۰
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div
+            class="w-[288px] h-[96px] rounded-2xl border border-[#D7D7D7] p-[16px] gap-[8px]"
+          >
+            <div
+              class="w-[256px] h-[64px] gap-[16px] flex flex-row justify-around"
+            >
+              <div
+                class="bg-[url(/../public/img/rserve/f-2.png)] w-[64px] h-[64px] rounded-full bg-cover"
+              ></div>
+              <div class="h-[61px] flex flex-col gap-[8px]">
+                <p class="h-[28px] font-[font-regular] text-base font-medium">
+                  محمدجواد امینی
+                </p>
+                <p
+                  class="h-[28px] font-[font-regular] text-base font-medium text-[#494949]"
+                >
+                  ۲۷ دی ماه ۱۳۸۰
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div
+            class="w-[288px] h-[96px] rounded-2xl border border-[#D7D7D7] p-[16px] gap-[8px]"
+          >
+            <div
+              class="w-[256px] h-[64px] gap-[16px] flex flex-row justify-around"
+            >
+              <div
+                class="bg-[url(/../public/img/rserve/f-3.png)] w-[64px] h-[64px] rounded-full bg-cover"
+              ></div>
+              <div class="h-[61px] flex flex-col gap-[8px]">
+                <p
+                  class="w-[89px] h-[28px] font-[font-regular] text-base font-medium"
+                >
+                  فرزانه حیدری
+                </p>
+                <p
+                  class="h-[28px] font-[font-regular] text-base font-medium text-[#494949]"
+                >
+                  ۲۷ دی ماه ۱۳۸۰
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div
+            class="w-[288px] h-[96px] rounded-2xl border border-[#D7D7D7] p-[16px] gap-[8px]"
+          >
+            <div
+              class="w-[256px] h-[64px] gap-[16px] flex flex-row justify-around"
+            >
+              <div
+                class="bg-[url(/../public/img/rserve/f-4.png)] w-[64px] h-[64px] rounded-full bg-cover"
+              ></div>
+              <div class="h-[61px] flex flex-col gap-[8px]">
+                <p class="h-[28px] font-[font-regular] text-base font-medium">
+                  فاطمه ابراهیمی‌فر
+                </p>
+                <p
+                  class="h-[28px] font-[font-regular] text-base font-medium text-[#494949]"
+                >
+                  ۲۷ دی ماه ۱۳۸۰
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- #endregion -->
+      <!-- #region مقاله و مجله-->
+      <!--متن بولد بالا-->
+      <div
+        class="desktop:w-[845px] h-[95px] desktop:top-[5326px] desktop:left-[297px] gap-[20px] absolute mobile:top-[8290px] mobile:w-[100%]"
+      >
+        <p
+          class="h-[42px] font-[font-regular] font-normal text-2xl text-[#5E5E5E] text-center"
+        >
+          مقالات ما
+        </p>
+        <div
+          class="desktop:w-[845px] h-[45px] flex flex-row items-center justify-center"
+        >
+          <p class="font-[font-regular] font-bold text-3xl">مجله</p>
+          <p class="font-[font-regular] font-bold text-3xl text-[#D79C10]">
+            خودرو
+          </p>
+        </div>
+      </div>
+      <!--مشاهده همه-->
+      <a href="مشاهده همه"
+        ><div
+          class="desktop:w-[184px] desktop:h-[48px] desktop:top-[5373px] left-[109px] absolute px-[16px] py-[4px] flex flex-row items-center gap-[8px] mobile:top-[9550px]"
+        >
+          <p class="font-[font-regular] text-[#194BF0]">مشاهده همه</p>
+          <div
+            class="bg-[url(/../public/img/banner/left.png)] w-[20px] h-[20px]"
+          ></div></div
+      ></a>
+      <!--مجلات-->
+      <div
+        class="desktop:w-[1221px] h-[370px] desktop:top-[5445px] desktop:left-[110px] gap-[24px] absolute flex desktop:flex-row mobile:top-[8390px] mobile:flex-col"
+      >
+        <div
+          class="w-[391px] h-[370px] rounded-2xl border border-[#D7D7D7] p-[16px] gap-[8px] bg-white flex flex-col"
+        >
+          <div
+            class="w-[359px] h-[195px] rounded-xl bg-[url(/../public/img/rserve/m-1.png)] bg-no-repeat bg-cover"
+          ></div>
+          <div class="w-[359px] h-[127px] px-[4px] gap-[16px] flex flex-col">
+            <div class="w-[351px] h-[86px] gap-[16px] flex flex-col">
+              <p
+                class="font-[font-regular] font-medium text-base text-[#414141]"
+              >
+                روش های مختلف برای اجاره خودرو
+              </p>
+              <p class="font-[font-regular] font-normal text-xs text-[#414141]">
+                 امروزه با تغییراتی که در سبک زندگی مردم و شرایط اقتصادی جوامع
+                به وجود آمده است نیازهای افراد و نحوه دسترسی به آنها نیز دچار
+                تحولاتی شده است.
+              </p>
+            </div>
+            <div class="w-[351px] h-[25px] gap-[16px] flex flex-row">
+              <div
+                class="bg-[url(/../public/img/rserve/time.png)] w-[70px] h-[25px]"
+              ></div>
+              <div
+                class="bg-[url(/../public/img/rserve/1223.png)] w-[57px] h-[25px] bg-no-repeat bg-cover"
+              ></div>
+            </div>
+          </div>
+        </div>
+
+        <div
+          class="w-[391px] h-[370px] rounded-2xl border border-[#D7D7D7] p-[16px] gap-[8px] bg-white flex flex-col"
+        >
+          <div
+            class="w-[359px] h-[195px] rounded-xl bg-[url(/../public/img/rserve/m-2.png)] bg-no-repeat bg-cover"
+          ></div>
+          <div class="w-[359px] h-[127px] px-[4px] gap-[16px] flex flex-col">
+            <div class="w-[351px] h-[86px] gap-[16px] flex flex-col">
+              <p
+                class="font-[font-regular] font-medium text-base text-[#414141]"
+              >
+                روش های مختلف برای اجاره خودرو
+              </p>
+              <p class="font-[font-regular] font-normal text-xs text-[#414141]">
+                 امروزه با تغییراتی که در سبک زندگی مردم و شرایط اقتصادی جوامع
+                به وجود آمده است نیازهای افراد و نحوه دسترسی به آنها نیز دچار
+                تحولاتی شده است.
+              </p>
+            </div>
+            <div class="w-[351px] h-[25px] gap-[16px] flex flex-row">
+              <div
+                class="bg-[url(/../public/img/rserve/time.png)] w-[70px] h-[25px]"
+              ></div>
+              <div
+                class="bg-[url(/../public/img/rserve/1223.png)] w-[57px] h-[25px] bg-no-repeat bg-cover"
+              ></div>
+            </div>
+          </div>
+        </div>
+
+        <div
+          class="w-[391px] h-[370px] rounded-2xl border border-[#D7D7D7] p-[16px] gap-[8px] bg-white flex flex-col"
+        >
+          <div
+            class="w-[359px] h-[195px] rounded-xl bg-[url(/../public/img/rserve/m-3.png)] bg-no-repeat bg-cover"
+          ></div>
+          <div class="w-[359px] h-[127px] px-[4px] gap-[16px] flex flex-col">
+            <div class="w-[351px] h-[86px] gap-[16px] flex flex-col">
+              <p
+                class="font-[font-regular] font-medium text-base text-[#414141]"
+              >
+                روش های مختلف برای اجاره خودرو
+              </p>
+              <p class="font-[font-regular] font-normal text-xs text-[#414141]">
+                 امروزه با تغییراتی که در سبک زندگی مردم و شرایط اقتصادی جوامع
+                به وجود آمده است نیازهای افراد و نحوه دسترسی به آنها نیز دچار
+                تحولاتی شده است.
+              </p>
+            </div>
+            <div class="w-[351px] h-[25px] gap-[16px] flex flex-row">
+              <div
+                class="bg-[url(/../public/img/rserve/time.png)] w-[70px] h-[25px]"
+              ></div>
+              <div
+                class="bg-[url(/../public/img/rserve/1223.png)] w-[57px] h-[25px] bg-no-repeat bg-cover"
+              ></div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- #endregion -->
+      <!-- #region foother-->
+      <div
+        class="desktop:w-[1224px] desktop:h-[432px] desktop:top-[5895px] desktop:left-[108px] rounded-2xl px-[24px] py-[56px] gap-[16px] bg-[#1E1E1EE5] absolute flex flex-col items-center mobile:top-[9600px] mobile:w-[90%] mobile:mx-auto mobile:left-[20px] mobile:h-[800px]"
+      >
+        <!--قسمت بالایی-->
+        <div
+          class="desktop:w-[1120px] desktop:h-[101px] rounded-2xl desktop:border border-[#868686] p-[16px] gap-[81px] flex desktop:flex-row"
+        >
+          <!--ارتباط با ما-->
+          <div
+            class="w-[254px] h-[69px] gap-[16px] flex flex-row justify-around items-center"
+          >
+            <div
+              class="w-[48px] h-[48px] bg-[url(/../public/img/rserve/icon1.png)]"
+            ></div>
+            <div
+              class="w-[113px] h-[69px] gap-[12px] flex flex-col text-center"
+            >
+              <p class="font-[font-regular] text-[#FFFFFF]">ارتباط با ما</p>
+              <p class="font-[font-regular] text-[#FFFFFF]">۰۹۱۲-۲۱۳۲۶۵۴۵</p>
+            </div>
+          </div>
+          <!--خز بین مقادیر -->
+          <div class="w-[1px] border border-[#868686]"></div>
+
+          <!--ایمیل-->
+          <div
+            class="w-[254px] h-[69px] gap-[16px] flex flex-row justify-around items-center"
+          >
+            <div
+              class="w-[48px] h-[48px] bg-[url(/../public/img/rserve/icon2.png)]"
+            ></div>
+            <div
+              class="w-[113px] h-[69px] gap-[12px] flex flex-col text-center"
+            >
+              <p class="font-[font-regular] text-[#FFFFFF]">ایمیل</p>
+              <p class="font-[font-regular] text-[#FFFFFF]">
+                autorent@info.com
+              </p>
+            </div>
+          </div>
+          <!--خز بین مقادیر -->
+          <div class="w-[1px] border border-[#868686]"></div>
+          <!--ادرس-->
+          <div
+            class="w-[254px] h-[69px] gap-[16px] flex flex-row justify-around items-center"
+          >
+            <div
+              class="w-[48px] h-[48px] bg-[url(/../public/img/rserve/icon3.png)]"
+            ></div>
+            <div
+              class="w-[113px] h-[69px] gap-[12px] flex flex-col text-center"
+            >
+              <p class="font-[font-regular] text-[#FFFFFF]">آدرس</p>
+              <p class="font-[font-regular] text-[#FFFFFF]">تهران- خ شادمان</p>
+            </div>
+          </div>
+        </div>
+        <!--قسمت پایینی-->
+        <div
+          class="desktop:w-[1176px] desktop:h-[233px] gap-[16px] flex flex-col items-center justify-center mobile:w-[100%]"
+        >
+          <div
+            class="desktop:w-[1115px] desktop:h-[168px] desktop:gap-[88px] flex desktop:flex-row mobile:flex-col mobile:w-[100%] mobile:gap-[20px]"
+          >
+            <div
+              class="desktop:w-[407px] desktop:h-[168px] gap-[24px] mobile:h-[200px]"
+            >
+              <div
+                class="bg-[url(/../public/img/rserve/logif.png)] w-[151px] h-[59px]"
+              ></div>
+              <p
+                class="desktop:w-[407px] h-[85px] font-[font-regular] font-normal text-sm text-[#FFFFFF] leading-8"
+              >
+                اتورنت با رویکرد اعتماد به مشتری، با در اختیار داشتن بزرگترین
+                ناوگان خودرویی متشکل از انواع خودروهای صفر کیلومتر، اقتصادی تا
+                تجاری در سراسر کشور ایران آماده خدمت‌رسانی به مشتریان است.
+              </p>
+            </div>
+            <div class="w-[134px] h-[156px] flex flex-col gap-[24px]">
+              <a href="دسترسی اسان"
+                ><p
+                  class="font-[font-regular] font-medium text-sm text-[#FFFFFF]"
+                >
+                  دسترسی آسان
+                </p></a
+              >
+              <a href="#ask"
+                ><p
+                  class="font-[font-regular] font-medium text-sm text-[#FFFFFF]"
+                >
+                  سوالات متداول
+                </p></a
+              >
+              <a href="تماس با ما"
+                ><p
+                  class="font-[font-regular] font-medium text-sm text-[#FFFFFF]"
+                >
+                  تماس با ما
+                </p></a
+              >
+              <a href="درباره ی ما"
+                ><p
+                  class="font-[font-regular] font-medium text-sm text-[#FFFFFF]"
+                >
+                  درباره ما
+                </p></a
+              >
+            </div>
+            <div class="w-[320px] h-[80px] flex flex-col gap-[8px] mt-[40px]">
+              <p
+                class="font-[font-regular] font-semibold text-base text-right text-[#FFFFFF]"
+              >
+                خبرنامه
+              </p>
+              <input
+                class="w-[320px] h-[40px] border border-white text-white font-[font-regular] rounded-md text-xs pr-[10px]"
+                type="email"
+                name="email"
+                id="email"
+                placeholder="ایمیل خود را وارد کنید..."
+              />
+              <div
+                class="w-[66px] h-[32px] rounded-md pt-[5px] bg-[#FDB713] absolute desktop:top-[249px] desktop:right-[1020px] font-[font-regular] font-semibold text-sm text-[#212121] text-center transition-transform transform active:scale-95 mobile:right-[270px] mobile:top-[644px]"
+              >
+                ارسال
+              </div>
+            </div>
+          </div>
+          <!--خط بین مقادیر -->
+          <div
+            class="desktop:w-[1120px] border border-[#868686] mobile:w-[100%]"
+          ></div>
+          <div
+            class="w-[1176px] h-[49px] gap-[10px] flex flex-row items-center justify-center"
+          >
+            <div
+              class="w-[24px] h-[24px] bg-[url(/../public/img/rserve/cc.png)]"
+            ></div>
+            <p
+              class="h-[25px] font-[font-regular] font-medium text-sm text-[#919191]"
+            >
+              تمامی حقوق این وبسایت متعلق به اتورنت می‌باشد
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- #endregion -->
+    </div>
+    <!-- #endregion -->
+
+    <script src="./src/js/main.js"></script>
+    <script>
+      const openModal = document.getElementById("openModal");
+      const closeModal = document.getElementById("closeModal");
+      const modal = document.getElementById("modal");
+      const phoneInput = document.getElementById("phoneInput");
+      const errorText = document.getElementById("errorText");
+      const termsCheckbox = document.getElementById("termsCheckbox");
+      const submitBtn = document.getElementById("openModal2");
+
+      openModal.addEventListener("click", () => {
+        modal.classList.remove("hidden");
+      });
+
+      closeModal.addEventListener("click", () => {
+        modal.classList.add("hidden");
+      });
+
+      modal.addEventListener("click", (e) => {
+        if (e.target === modal) {
+          modal.classList.add("hidden");
+        }
+      });
+
+      phoneInput.addEventListener("input", () => {
+        const phoneRegex = /^09\d{9}$/; // شماره موبایل ایرانی
+        if (phoneRegex.test(phoneInput.value)) {
+          errorText.classList.add("hidden");
+        } else {
+          errorText.classList.remove("hidden");
+        }
+      });
+
+      termsCheckbox.addEventListener("change", () => {
+        if (termsCheckbox.checked) {
+          submitBtn.classList.remove("opacity-50", "cursor-not-allowed");
+        } else {
+          submitBtn.classList.add("opacity-50", "cursor-not-allowed");
+        }
+      });
+      const openModal2 = document.getElementById("openModal2");
+      const closeModal2 = document.getElementById("closeModal2");
+      const modalStep2 = document.getElementById("modalStep2");
+      const verifyCode = document.getElementById("verifyCode");
+      const codeInputs = document.querySelectorAll(".code-input");
+
+      openModal2.addEventListener("click", () => {
+        modalStep2.classList.remove("hidden");
+      });
+
+      closeModal2.addEventListener("click", () => {
+        modalStep2.classList.add("hidden");
+      });
+
+      // جابجایی بین فیلدهای ورودی کد تأیید
+      codeInputs.forEach((input, index) => {
+        input.addEventListener("input", (e) => {
+          if (e.target.value.length === 1 && index < codeInputs.length - 1) {
+            codeInputs[index + 1].focus();
+          }
+          checkFilled();
+        });
+
+        input.addEventListener("keydown", (e) => {
+          if (e.key === "Backspace" && index > 0 && !e.target.value) {
+            codeInputs[index - 1].focus();
+          }
+        });
+      });
+
+      function checkFilled() {
+        let filled = Array.from(codeInputs).every(
+          (input) => input.value.length === 1
+        );
+        if (filled) {
+          verifyCode.classList.remove("opacity-50", "cursor-not-allowed");
+        } else {
+          verifyCode.classList.add("opacity-50", "cursor-not-allowed");
+        }
+      }
+    </script>
+  </body>
+</html>

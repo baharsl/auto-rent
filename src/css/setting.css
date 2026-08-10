@@ -1,0 +1,81 @@
+
+  /*font*/
+  
+  @font-face {
+    font-family: font-black;
+    src: url(../font/Estedad-Black.eot);
+    src: url(../font/Estedad-Black.ttf);
+    src: url(../font/Estedad-Black.woff);
+    src: url(../font/Estedad-Black.woff2);
+  }
+  @font-face {
+    font-family: font-bold;
+    src: url(../font/Estedad-Bold.eot);
+    src: url(../font/Estedad-Bold.ttf);
+    src: url(../font/Estedad-Bold.woff);
+    src: url(../font/Estedad-Bold.woff2);
+  }
+  @font-face {
+    font-family: font-extrabold;
+    src: url(../font/Estedad-ExtraBold.eot);
+    src: url(../font/Estedad-ExtraBold.ttf);
+    src: url(../font/Estedad-ExtraBold.woff);
+    src: url(../font/Estedad-ExtraBold.woff2);
+  }
+  @font-face {
+    font-family: font-extralight;
+    src: url(../font/Estedad-ExtraLight.eot);
+    src: url(../font/Estedad-ExtraLight.ttf);
+    src: url(../font/Estedad-ExtraLight.woff);
+    src: url(../font/Estedad-ExtraLight.woff2);
+  }
+  @font-face {
+    font-family: font-light;
+    src: url(../font/Estedad-Light.eot);
+    src: url(../font/Estedad-Light.ttf);
+    src: url(../font/Estedad-Light.woff);
+    src: url(../font/Estedad-Light.woff2);
+  }
+  @font-face {
+    font-family: font-medium;
+    src: url(../font/Estedad-Medium.eot);
+    src: url(../font/Estedad-Medium.ttf);
+    src: url(../font/Estedad-Medium.woff);
+    src: url(../font/Estedad-Medium.woff2);
+  }
+  @font-face {
+    font-family: font-regular;
+    src: url(../font/Estedad-Regular.eot);
+    src: url(../font/Estedad-Regular.ttf);
+    src: url(../font/Estedad-Regular.woff);
+    src: url(../font/Estedad-Regular.woff2);
+  }
+  @font-face {
+    font-family: font-semibold;
+    src: url(../font/Estedad-SemiBold.eot);
+    src: url(../font/Estedad-SemiBold.ttf);
+    src: url(../font/Estedad-SemiBold.woff);
+    src: url(../font/Estedad-SemiBold.woff2);
+  }
+  @font-face {
+    font-family: font-thin;
+    src: url(../font/Estedad-Thin.eot);
+    src: url(../font/Estedad-Thin.ttf);
+    src: url(../font/Estedad-Thin.woff);
+    src: url(../font/Estedad-Thin.woff2);
+  }
+  @font-face{
+    font-family: number;
+    src: url(../font/Tanha.ttf);
+  }
+  
+:root{
+  --font: font-regular;
+  --font:number;
+}
+
+@theme {
+  --breakpoint-*: initial;
+  --breakpoint-desktop: 1024px;
+  --breakpoint-mobile: 340px;
+}
